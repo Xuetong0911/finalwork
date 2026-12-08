@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="基督山伯爵作品折纸插画">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f3e9"/><stop offset="1" stop-color="#e5dbf5"/></linearGradient>
+</defs>
+<rect width="800" height="460" fill="url(#bg)"/>
+<circle cx="690" cy="70" r="96" fill="#9b7bcf" opacity=".18"/>
+<path d="M0 380 L220 250 L420 380 L620 250 L800 360 L800 460 L0 460Z" fill="#3fa583" opacity=".14"/>
+<polygon points="250,110 520,90 520,340 250,360" fill="#22745c"/>
+<polygon points="280,130 550,110 550,360 280,380" fill="#ffffff" opacity=".92"/>
+<polygon points="280,130 415,120 415,370 280,380" fill="#e3f3e9"/>
+<polygon points="415,120 550,110 550,360 415,370" fill="#f2ecfb"/>
+<polygon points="550,110 590,150 550,190" fill="#9b7bcf"/>
+<path d="M310 180 L390 174 M310 210 L385 205 M310 240 L370 236" stroke="#3fa583" stroke-width="5" opacity=".65"/>
+<path d="M440 174 L515 169 M440 204 L500 200 M440 234 L480 231" stroke="#9b7bcf" stroke-width="5" opacity=".6"/>
+<text x="62" y="92" font-family="KaiTi,STKaiti,serif" font-size="48" fill="#175043">基督山伯爵</text>
+<text x="64" y="128" font-family="Arial,sans-serif" font-size="15" letter-spacing="5" fill="#6d4fa5">CLASSIC LITERATURE / 01</text>
+<text x="640" y="410" font-family="KaiTi,STKaiti,serif" font-size="34" fill="#6d4fa5" opacity=".55">书页里的复仇</text>
+</svg>

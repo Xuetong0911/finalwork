@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="传播学知识树作品折纸插画">
+<defs><linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f3e9"/><stop offset="1" stop-color="#f2ecfb"/></linearGradient></defs>
+<rect width="800" height="460" fill="url(#bg4)"/>
+<polygon points="540,60 560,105 610,105 570,135 585,185 540,155 495,185 510,135 470,105 520,105" fill="#9b7bcf"/>
+<polygon points="540,130 400,330 680,330" fill="#22745c"/>
+<polygon points="540,220 350,400 730,400" fill="#3fa583"/>
+<polygon points="540,310 300,440 780,440" fill="#6d4fa5" opacity=".75"/>
+<rect x="515" y="420" width="50" height="30" fill="#175043"/>
+<circle cx="540" cy="230" r="15" fill="#e5dbf5" stroke="#fff" stroke-width="3"/>
+<circle cx="470" cy="300" r="14" fill="#9ed8bf" stroke="#fff" stroke-width="3"/>
+<circle cx="610" cy="300" r="14" fill="#e5dbf5" stroke="#fff" stroke-width="3"/>
+<circle cx="425" cy="380" r="13" fill="#f2ecfb" stroke="#fff" stroke-width="3"/>
+<circle cx="540" cy="370" r="13" fill="#9ed8bf" stroke="#fff" stroke-width="3"/>
+<circle cx="655" cy="380" r="13" fill="#f2ecfb" stroke="#fff" stroke-width="3"/>
+<text x="58" y="90" font-family="KaiTi,STKaiti,serif" font-size="48" fill="#175043">传播学知识树</text>
+<text x="60" y="126" font-family="Arial,sans-serif" font-size="15" letter-spacing="5" fill="#6d4fa5">VIBE CODING / 03</text>
+<text x="60" y="212" font-family="KaiTi,STKaiti,serif" font-size="26" fill="#48336f" opacity=".85">点亮六颗理论装饰球</text>
+<text x="60" y="256" font-family="KaiTi,STKaiti,serif" font-size="20" fill="#22745c" opacity=".8">5W · 议程设置 · 把关人……</text>
+</svg>

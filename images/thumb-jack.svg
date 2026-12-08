@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="雾都迷案作品折纸插画">
+<defs><linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#332454"/><stop offset="1" stop-color="#175043"/></linearGradient></defs>
+<rect width="800" height="460" fill="url(#bg3)"/>
+<circle cx="620" cy="120" r="72" fill="#e3f3e9" opacity=".16"/>
+<path d="M0 400 L120 330 L240 400 L360 320 L500 400 L640 330 L800 410 L800 460 L0 460Z" fill="#0f2b28" opacity=".65"/>
+<polygon points="430,250 610,180 690,260 560,330" fill="#9b7bcf" opacity=".9"/>
+<polygon points="430,250 560,330 520,380" fill="#3fa583"/>
+<polygon points="610,180 650,120 680,190" fill="#e5dbf5" opacity=".8"/>
+<circle cx="632" cy="212" r="8" fill="#332454"/>
+<path d="M690 260 L770 250 L700 285Z" fill="#9b7bcf"/>
+<path d="M470 300 L420 360 L510 336Z" fill="#3fa583" opacity=".75"/>
+<text x="58" y="106" font-family="KaiTi,STKaiti,serif" font-size="54" fill="#f7f8f3">雾都迷案</text>
+<text x="60" y="146" font-family="Arial,sans-serif" font-size="15" letter-spacing="5" fill="#9ed8bf">JACK THE RIPPER / 04</text>
+<text x="60" y="220" font-family="KaiTi,STKaiti,serif" font-size="26" fill="#e5dbf5" opacity=".86">谁制造了「杰克」？</text>
+<path d="M60 258 L330 258" stroke="#9b7bcf" stroke-width="3" opacity=".7"/>
+<text x="60" y="304" font-family="KaiTi,STKaiti,serif" font-size="20" fill="#9ed8bf" opacity=".8">高热度 ≠ 硬事实</text>
+</svg>
